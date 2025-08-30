@@ -1,0 +1,16 @@
+body{
+margin: 0 auto;
+}
+ul{
+    list-style: none;
+    text-decoration: none;
+
+}
+ li{
+    margin-top: 55px;
+    margin-bottom: 25px
+ }
+.container{
+        display: flex;
+    justify-content: space-around;
+}
